@@ -5,7 +5,7 @@ Author-Muhammad Essa.
 <br>
 This is my developer journey of coding.
 <br>
-You don't need to fear with anytype of bug.
+You don't need to fear with any type of bug.
 <br>
 I want to become a Full Stack Developer including AI Integration.
 <br>
