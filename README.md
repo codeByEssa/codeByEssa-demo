@@ -3,7 +3,7 @@ This is my First Git Repository.
 <br>
 Author-Muhammad Essa.
 <br>
-This is my developer journey  of coding.
+This is my developer journey of coding.
 <br>
 You don't need to fear with any type of bug.
 <br>
